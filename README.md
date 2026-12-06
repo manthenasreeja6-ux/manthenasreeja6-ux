@@ -66,7 +66,7 @@ My goal is to become a skilled Full Stack Developer, build impactful application
 
 📫 Connect With Me
 
-- 💼 LinkedIn: 
+- 💼 LinkedIn: https://www.linkedin.com/in/manthena-sreeja-924038409?trk=contact-info
 - 🌐 Portfolio: Coming Soon
 - 📧 Email: manthenasreeja6@gmail.com
 ---
